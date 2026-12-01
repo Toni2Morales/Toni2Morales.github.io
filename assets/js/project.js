@@ -5,6 +5,13 @@ const projectcards = document.querySelector(".projectcards");
 
 // Array of object for projects
 const projects = [
+    {
+    title: "Optimizador de Suscripciones",
+    cardImage: "assets/images/project-page/SaaS-O-Matic.png",
+    description: "",
+    tagimg: "",
+    Githublink: "https://github.com/Toni2Morales/SaaS-O-Matic",
+  },
   {
     title: "Agente de Inteligencia Documental",
     cardImage: "assets/images/project-page/DocuMind.png",
